@@ -1,0 +1,173 @@
+{
+  "ultima_actualizacion": null,
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Starlink Mini X",
+      "slug": "starlink-mini-x",
+      "imagen": "imagenes/producto1.jpg",
+      "enlace": "https://meli.la/1FMrYW7"
+    },
+    {
+      "id": 2,
+      "nombre": "Nintendo Switch 2",
+      "slug": "nintendo-switch-2",
+      "imagen": "imagenes/producto2.jpg",
+      "enlace": "https://meli.la/1b4RxZ7"
+    },
+    {
+      "id": 3,
+      "nombre": "Escritorio Eléctrico 120 cm",
+      "slug": "escritorio-electrico-120",
+      "imagen": "imagenes/producto3.jpg",
+      "enlace": "https://meli.la/1QepJH1"
+    },
+    {
+      "id": 4,
+      "nombre": "Honeywhale M2 Pro",
+      "slug": "honeywhale-m2-pro",
+      "imagen": "imagenes/producto4.jpg",
+      "enlace": "https://meli.la/16qfBgQ"
+    },
+    {
+      "id": 5,
+      "nombre": "Monitor Curvo Ultrawide",
+      "slug": "monitor-curvo-ultrawide",
+      "imagen": "imagenes/producto5.jpg",
+      "enlace": "https://meli.la/18hvWZc"
+    },
+    {
+      "id": 6,
+      "nombre": "Hisense 65 4K",
+      "slug": "hisense-65-4k",
+      "imagen": "imagenes/producto6.jpg",
+      "enlace": "https://meli.la/2C4v6vL"
+    },
+    {
+      "id": 7,
+      "nombre": "Control DualSense Starlight",
+      "slug": "dualsense-starlight",
+      "imagen": "imagenes/producto7.jpg",
+      "enlace": "https://meli.la/1R7zfEU"
+    },
+    {
+      "id": 8,
+      "nombre": "Xiaomi Scooter 6",
+      "slug": "xiaomi-scooter-6",
+      "imagen": "imagenes/producto8.jpg",
+      "enlace": "https://meli.la/22cPTiw"
+    },
+    {
+      "id": 9,
+      "nombre": "Lenovo IdeaTab 128GB",
+      "slug": "lenovo-ideatab",
+      "imagen": "imagenes/producto9.jpg",
+      "enlace": "https://meli.la/21WLGa8"
+    },
+    {
+      "id": 10,
+      "nombre": "Redmi Note 15 Pro 5G",
+      "slug": "redmi-note-15-pro",
+      "imagen": "imagenes/producto10.jpg",
+      "enlace": "https://meli.la/1Z8uJma"
+    },
+    {
+      "id": 11,
+      "nombre": "Samsung Galaxy Tab A11",
+      "slug": "galaxy-tab-a11",
+      "imagen": "imagenes/producto11.jpg",
+      "enlace": "https://meli.la/1V1p6xu"
+    },
+    {
+      "id": 12,
+      "nombre": "Escritorio Bonno Y01",
+      "slug": "bonno-y01",
+      "imagen": "imagenes/producto12.jpg",
+      "enlace": "https://meli.la/1UbPuVU"
+    },
+    {
+      "id": 13,
+      "nombre": "Silla Ergonómica",
+      "slug": "silla-ergonomica",
+      "imagen": "imagenes/producto13.jpg",
+      "enlace": "https://meli.la/1Lhs8EL"
+    },
+    {
+      "id": 14,
+      "nombre": "Toyota LC300 Infantil",
+      "slug": "toyota-lc300-infantil",
+      "imagen": "imagenes/producto14.jpg",
+      "enlace": "https://meli.la/22yZ617"
+    },
+    {
+      "id": 15,
+      "nombre": "Caminadora Magnux",
+      "slug": "caminadora-magnux",
+      "imagen": "imagenes/producto15.jpg",
+      "enlace": "https://meli.la/2pe5spc"
+    },
+    {
+      "id": 16,
+      "nombre": "Samsung Essential S32GF",
+      "slug": "samsung-essential-s32gf",
+      "imagen": "imagenes/producto16.jpg",
+      "enlace": "https://meli.la/1GDrSM5"
+    },
+    {
+      "id": 17,
+      "nombre": "Power Bank BAT201",
+      "slug": "powerbank-bat201",
+      "imagen": "imagenes/producto17.jpg",
+      "enlace": "https://meli.la/2byo58m"
+    },
+    {
+      "id": 18,
+      "nombre": "TCL 55 Mini LED 4K",
+      "slug": "tcl-55-mini-led",
+      "imagen": "imagenes/producto18.jpg",
+      "enlace": "https://meli.la/1tmznxm"
+    },
+    {
+      "id": 19,
+      "nombre": "Soporte Monitor Ergonómico",
+      "slug": "soporte-monitor",
+      "imagen": "imagenes/producto19.jpg",
+      "enlace": "https://meli.la/2so6jMH"
+    },
+    {
+      "id": 20,
+      "nombre": "Minibar JLC 93L",
+      "slug": "minibar-jlc",
+      "imagen": "imagenes/producto20.jpg",
+      "enlace": "https://meli.la/2evHGHv"
+    },
+    {
+      "id": 21,
+      "nombre": "Motorola Moto G67 5G",
+      "slug": "moto-g67",
+      "imagen": "imagenes/producto21.jpg",
+      "enlace": "https://meli.la/136qW6S"
+    },
+    {
+      "id": 22,
+      "nombre": "Hidrolavadora Kärcher",
+      "slug": "hidrolavadora-karcher",
+      "imagen": "imagenes/producto22.jpg",
+      "enlace": "https://meli.la/1GmHFeJ"
+    },
+    {
+      "id": 23,
+      "nombre": "MacBook Air M5",
+      "slug": "macbook-air-m5",
+      "imagen": "imagenes/producto23.jpg",
+      "enlace": "https://meli.la/2wcejYE"
+    },
+    {
+      "id": 24,
+      "nombre": "Moto Eléctrica Infantil",
+      "slug": "moto-electrica-infantil",
+      "imagen": "imagenes/producto24.jpg",
+      "enlace": "https://meli.la/1yGWeej"
+    }
+  ]
+}
